@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Archivo", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --color-graphite: #0c0d0f;
+  --color-surface: #14161a;
+  --color-surface-raised: #1a1d22;
+  --color-steel: #c8cdd6;
+  --color-accent: #e86a28;
+  --color-accent-hover: #f07b3d;
+}
+
+@layer base {
+  html {
+    background-color: #0c0d0f;
+    color: #f3f4f6;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle dark treatment for embedded OpenStreetMap / Google Maps iframe */
+.map-dark-filter {
+  filter: grayscale(0.85) invert(0.92) contrast(0.9) hue-rotate(180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

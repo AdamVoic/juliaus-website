@@ -1,0 +1,6 @@
+{
+  "name": "Juliaus autodirbtuvės – Autoservisas Vilniuje",
+  "description": "Profesionalus automobilių remontas, diagnostika ir techninė priežiūra Vilniuje, Savanorių pr. 174A-2. UAB „Juliaus autodirbtuvės“.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
